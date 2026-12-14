@@ -41,6 +41,7 @@ An analysis of customer churn to understand why customers leave.
 ## 📚 Currently Learning
 
 AI and Data Science certification from IIT Indore
+Power BI certification from OfficeMaster
 
 ## 📫 Connect with Me
 
